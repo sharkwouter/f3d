@@ -359,7 +359,7 @@ macro(f3d_plugin_build)
   if (UNIX AND NOT APPLE AND NOT ANDROID)
     foreach(mimetype_xml ${F3D_PLUGIN_MIMETYPE_XML_FILES})
       install(FILES "${mimetype_xml}"
-        DESTINATION "share/mime/packages"
+        DESTINATION "/usr/share/mime/packages"
         COMPONENT mimetypes
         EXCLUDE_FROM_ALL)
     endforeach()
@@ -375,7 +375,7 @@ macro(f3d_plugin_build)
         DESTINATION "share/applications"
         COMPONENT plugin)
       install(FILES "${CMAKE_BINARY_DIR}/share/thumbnailers/f3d-plugin-${F3D_PLUGIN_NAME}.thumbnailer"
-        DESTINATION "share/thumbnailers"
+        DESTINATION "/usr/share/thumbnailers"
         COMPONENT plugin)
     endif()
   endif()
