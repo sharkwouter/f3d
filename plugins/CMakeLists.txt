@@ -6,6 +6,7 @@ option(F3D_PLUGIN_BUILD_OCCT "OpenCASCADE plugin (STEP and IGES files)" OFF)
 option(F3D_PLUGIN_BUILD_USD "Universal Scene Description plugin (USD files)" OFF)
 option(F3D_PLUGIN_BUILD_VDB "VDB plugin, using OpenVDB (VDB files)" OFF)
 option(F3D_PLUGIN_BUILD_WEBIFC "webifc plugin (IFC files)" OFF)
+option(F3D_PLUGIN_BUILD_DAVILEX "Davilex game plugin (D3D files)" OFF)
 
 add_subdirectory(native)
 
@@ -15,6 +16,10 @@ endif()
 
 if (F3D_PLUGIN_BUILD_ASSIMP)
   add_subdirectory(assimp)
+endif()
+
+if (F3D_PLUGIN_BUILD_DAVILEX)
+  add_subdirectory(davilex)
 endif()
 
 if (F3D_PLUGIN_BUILD_DRACO)
